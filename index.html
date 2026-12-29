@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111613">
+<title>游戏大厅 · AICORP</title>
+<meta name="description" content="在浏览器中游玩《雨夜来电》。回到 1978 年的青溪县广播站，追查失联的村线，解开六个房间的机关。">
+<meta property="og:title" content="雨夜来电 · AICORP 游戏大厅">
+<meta property="og:image" content="./thumbnail.695072748487.webp">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="./cover.f7d9f8f39a21.webp" fetchpriority="high">
+<style>
+:root{color-scheme:dark;--paper:#f4e6ce;--gold:#d7b378;--rule:#f1d6a528;--serif:"Songti SC",STSong,"Noto Serif CJK SC",SimSun,serif}
+*{box-sizing:border-box}html{background:#101412;scroll-behavior:smooth}body{margin:0;color:var(--paper);font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;background:radial-gradient(ellipse at 75% 10%,#26302773,transparent 64%)}a,button{color:inherit;text-decoration:none;cursor:pointer;touch-action:manipulation}button{padding:0;border:0;background:none;font:inherit}a:focus-visible,button:focus-visible{outline:3px solid #ffcc82;outline-offset:5px}h1,h2,p,figure{margin:0}img{display:block;max-width:100%}svg{width:1.25em;height:1.25em;flex:none;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.shell{width:min(1420px,90vw);margin:auto}header,header a,header button,.heading,.title,.tags,.tags span,.row,.enter,.resume,.tail,.tools,.badge,dialog footer{display:flex;align-items:center}
+header,.heading,.tail,dialog footer{justify-content:space-between}
+header{height:clamp(72px,9.9vh,104px);border-bottom:1px solid var(--rule)}header a{gap:13px;font-weight:740;letter-spacing:.13em;font-size:19px}header a img{width:35px}header em{height:18px;width:1px;background:#e9d4aa45;margin:0 5px}header a span{font-size:15px;letter-spacing:.16em;font-weight:500}header button{gap:9px;font-size:14px;letter-spacing:.07em;color:#ddd5c6;min-height:44px}header button:hover{color:#ffbc89}
+.heading{margin:30px 0 20px}h1,h2{font-size:clamp(22px,2vw,30px);letter-spacing:.09em;font-weight:650}.heading p{font-size:13px;color:#aaa99a;letter-spacing:.1em}.heading b{color:var(--gold);font:italic 21px Georgia}
+.feature{display:block;isolation:isolate;position:relative;overflow:hidden;min-height:450px;border-radius:17px;background:#0b1614;box-shadow:0 18px 56px #0003;border:1px solid #dabc832e}
+.back,.wash{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;object-position:60% 53%;transition:transform 1.35s}
+.feature:hover .back{transform:scale(1.022)}.wash{z-index:-1;background:linear-gradient(90deg,#081310 0%,#091411eb 14%,#0a1715b0 36%,#080d1040 60%,transparent 87%),linear-gradient(0deg,#060e0dc4,transparent 28%,#080e0d20)}
+.content{padding:clamp(46px,4.5vw,88px) 5.3%;width:60%;text-shadow:0 1px 8px #0006}
+.badge{gap:11px;letter-spacing:.17em;font:600 clamp(13px,1.1vw,17px) var(--serif);color:var(--gold)}.badge:before{content:"";width:38px;height:1px;background:currentColor}
+.title{gap:1.6%;margin:clamp(16px,1.7vw,30px) 0 19px -1.8%}.title img{width:75%;height:auto}.title span{display:block;border:2px solid #c8573c;outline:1px solid #b64930;outline-offset:2px;transform:rotate(5deg);font:bold clamp(14px,1.3vw,23px)/1.13 var(--serif);color:#ed7355;letter-spacing:0;padding:.15em;align-self:flex-end;margin-bottom:4%}
+.lead{font:500 clamp(16px,1.3vw,22px)/1.85 var(--serif);color:#f3e6cf;letter-spacing:.065em}.tags{margin-top:21px;font-size:14px;color:#d1c8b8;gap:21px;flex-wrap:wrap}.tags span{gap:.45em;white-space:nowrap}.tags svg{color:#e0b97d}
+.row{margin-top:30px;gap:19px}.enter,.resume{justify-content:center;gap:19px;letter-spacing:.12em;border-radius:6px;background:linear-gradient(118deg,#c94b34,#ad3622);padding:14px 33px;font-size:17px;font-weight:600;box-shadow:inset 0 0 0 1px #fba9854d,0 5px 14px #0003;text-shadow:none;transition:filter .18s}.feature:hover .enter{filter:brightness(1.12)}.row small{font-size:13px;color:#d6cdb9;line-height:1.7;letter-spacing:.04em}
+.screens{margin:30px auto 55px}.screens .heading{margin-bottom:16px}.screens h2{font-size:21px}.tools{gap:10px;color:#abae9f;font-size:13px}.tools svg{width:17px}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.6vw,24px)}
+.strip button{display:block;text-align:left;position:relative;border-radius:10px;overflow:hidden;aspect-ratio:16/9;background:#19201c;border:1px solid #efdcbd1c}
+.strip button img{width:100%;height:100%;object-fit:cover;transition:transform .45s}.strip button:hover img{transform:scale(1.06)}
+.strip span{position:absolute;inset:0;display:flex;align-items:end;background:linear-gradient(transparent 40%,#030908d9);padding:6%;font:600 clamp(14px,1.19vw,18px) var(--serif);letter-spacing:.12em}
+.tail{font-size:12px;color:#9b9e92;padding:22px 0 30px;border-top:1px solid var(--rule);letter-spacing:.07em;gap:12px}
+dialog{background:#1a211e;box-shadow:0 18px 95px #000a;color:#e9dec5;border-radius:13px;border:1px solid #b8936159;padding:0;max-width:none;width:min(94vw,1250px);overflow:auto}dialog::backdrop{background:#040706e8;backdrop-filter:blur(8px)}
+dialog footer{padding:12px 20px;gap:12px}dialog button{display:grid;place-items:center;width:40px;min-height:40px;border-radius:50%;border:1px solid #ceb58852;color:#f2ddad}dialog button:hover{background:#ddbb7b31}
+#photo{width:100%;max-height:75vh;object-fit:contain;background:#0a100d}#info{width:min(90vw,510px);padding:27px 30px}#info h2{font-size:23px}#info p{line-height:1.9;font-size:15px;margin:18px auto 0;color:#d7d2c5}
+@media(max-width:940px){.shell{width:92vw}.content{width:74%}.back{object-position:70% 50%}.strip{grid-template-columns:repeat(2,1fr)}.title img{width:72%}.lead{font-size:16px}.tags{gap:14px}.feature{min-height:0}}
+@media(max-width:640px){.shell{width:91vw}header{height:66px}header a{gap:7px;font-size:16px}header a img{width:29px}header em{margin:0 3px}header a span,header button{font-size:13px}header button{gap:5px}.heading{margin:21px 1px 13px}.heading p{font-size:12px}.heading b{font-size:17px}.back{height:59%;object-position:76% 47%}.wash{background:linear-gradient(0deg,#0d1916 0% 43%,#0d191600 76%)}.content{padding:46vw 6.8% 26px;width:100%}.title{margin:13px 0 14px -1.6%}.title img{width:79%}.title span{font-size:3.1vw}.lead{font-size:clamp(14px,3.6vw,18px);letter-spacing:.02em}.tags{font-size:13px;gap:16px;margin-top:15px}.row{margin-top:23px;flex-wrap:wrap;gap:11px}.enter{font-size:16px;padding:12px 22px}.row small{font-size:12px}.screens h2{font-size:19px}.screens{margin-top:23px;margin-bottom:36px}.tail{font-size:11px;flex-wrap:wrap}.tools{font-size:12px;gap:6px}}
+@media(max-width:385px){header a span,header em{display:none}.tags{gap:10px;font-size:12px}.lead{font-size:13px}.enter{padding:11px 19px}.row small{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body><div class="shell">
+<header><a href="./"><img src="./icon.svg" alt="">AICORP<em></em><span>游戏大厅</span></a><button id="help"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 5 2c-1 1-2 1-2 3m0 3v.1"/></svg>游玩说明</button></header>
+<main><div class="heading"><h1>选择游戏</h1><p>共 <b>1</b> 款游戏</p></div>
+<a class="feature" href="./raincall.html" aria-label="进入游戏《雨夜来电》">
+<img class="back" src="./cover.f7d9f8f39a21.webp" alt="" fetchpriority="high"><div class="wash"></div>
+<div class="content"><div class="badge">一九七八年　·　青溪县广播站</div>
+<h2 class="title"><img src="./title.1f6b3724d9c8.webp" alt="雨夜来电" width="1680" height="492"><span aria-hidden="true">青<br>溪</span></h2>
+<p class="lead">暴雨夜，你被困在地下广播站。<br>一部断线的电话响了。谁在河对岸等你？</p>
+<div class="tags"><span><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg>密室逃脱</span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/></svg>单人</span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>约 2 小时</span></div>
+<div class="row"><span class="enter">进入游戏 <svg viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span><small id="progress">简体中文　·　自动存档</small></div></div></a>
+<section class="screens"><div class="heading"><h2>游戏画面</h2><div class="tools"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>点击放大</div></div>
+<div class="strip"><button data-src="./r0.d70a3e553d43.webp" aria-label="放大查看值班室"><img src="scene-r0.88c95795e58d.webp" width="640" height="360" alt="" loading="lazy"><span>值班室</span></button><button data-src="./lens1.b6f97a43ae21.webp" aria-label="放大查看六路交换台"><img src="scene-lens1.e392aa485c5c.webp" width="640" height="360" alt="" loading="lazy"><span>六路交换台</span></button><button data-src="./r2.7245c323f5e1.webp" aria-label="放大查看录音间"><img src="scene-r2.b6ba4c0aedbb.webp" width="640" height="360" alt="" loading="lazy"><span>录音间</span></button><button data-src="./r5.b85f40b890df.webp" aria-label="放大查看播音室"><img src="scene-r5.c58afb2b6c91.webp" width="640" height="360" alt="" loading="lazy"><span>播音室</span></button></div>
+</section></main>
+<footer class="tail"><span>AICORP　/　游戏大厅</span><span>游戏进度保存在当前浏览器</span></footer>
+</div>
+<dialog id="viewer"><img id="photo" alt=""><footer><strong id="caption"></strong><div class="tools"><button aria-label="上一张" id="prev">←</button><button aria-label="下一张" id="next">→</button><button aria-label="关闭" id="close">✕</button></div></footer></dialog>
+<dialog id="info"><div class="heading" style="margin:0"><h2>游玩说明</h2><button aria-label="关闭" id="quit">✕</button></div>
+<p>选择游戏封面，进入标题页后点击「开始游戏」。建议使用电脑全屏游玩，手机可横屏查看场景。</p>
+<p>点击场景里的光点调查物件。按空格显示物件名称，按 J 翻阅手记，按 H 查看提示，按 Esc 返回。</p>
+<p>进度保存在本机浏览器。换设备前，可从暂停菜单导出存档，在另一台设备的游戏标题页选择「载入存档」。离线版的存档也能导入。</p></dialog>
+<script>
+const $=s=>document.querySelector(s),cards=[...document.querySelectorAll('.strip button')],viewer=$('#viewer'),info=$('#info');let n=0
+function picture(i){n=(i+cards.length)%cards.length;const card=cards[n],label=card.textContent;$('#photo').src=card.dataset.src;$('#photo').alt=label;$('#caption').textContent=label+'　'+(n+1)+' / '+cards.length;if(!viewer.open)viewer.showModal()}
+cards.forEach((el,i)=>el.onclick=()=>picture(i))
+$('#help').onclick=()=>info.showModal();$('#quit').onclick=()=>info.close()
+$('#prev').onclick=()=>picture(n-1);$('#next').onclick=()=>picture(n+1);$('#close').onclick=()=>viewer.close()
+viewer.onkeydown=e=>{if(e.key==='ArrowLeft')picture(n-1);if(e.key==='ArrowRight')picture(n+1)}
+for(const d of [viewer,info])d.addEventListener('click',e=>{if(e.target===d){const b=d.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)d.close()}})
+window.addEventListener('pageshow',()=>{try{const s=JSON.parse(localStorage.getItem('Qingxi-radio-1978-v1'));if(s&&s.v===1&&Number.isInteger(s.r)&&s.r>=0&&s.r<6)$('#progress').textContent=s.ended?'已通关　·　可回顾结局':'本机存档　·　第'+'一二三四五六'[s.r]+'章'}catch{}})
+</script></body></html>
