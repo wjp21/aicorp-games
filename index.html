@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#111613">
 <title>游戏大厅 · AICORP</title>
-<meta name="description" content="在浏览器中游玩《雨夜来电》。在 1978 年的青溪县广播站自由探索，解开六间屋里的机关。实时 3D 版加入跨越十年的单人支线《纸船》，也可选择原版点击探索。">
+<meta name="description" content="在浏览器中游玩《雨夜来电》。重制版把所有机关都搬进了 3D 场景，直接拖、拧、插、按，在 1978 年的青溪县广播站里走完六章。旧 3D 版和原版点击探索也都保留。">
 <meta property="og:title" content="雨夜来电 · AICORP 游戏大厅">
 <meta property="og:image" content="./thumbnail.695072748487.webp">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
@@ -58,6 +58,8 @@ kbd{padding:2px 6px;min-width:30px;text-align:center;border:1px solid #c8a8735f;
 @media(max-width:760px){.versions a{font-size:14px;padding:11px 16px;gap:7px}.versions{gap:12px}}
 @media(max-width:640px){.content{padding:46vw 6.8% 26px}.versions{margin-top:21px;display:grid;grid-template-columns:1.08fr 1fr;gap:9px}.versions a{width:100%;min-height:46px;padding:10px 4px;gap:6px;font-size:clamp(12px,3.72vw,16px);letter-spacing:.01em}.drift{font-size:clamp(12px,3.37vw,16px);gap:5px}.versions small{font-size:11px;letter-spacing:.02em}.versions>div{gap:6px}.enter svg{width:1.08em}#info{padding:18px 20px}#info .keys{grid-template-columns:repeat(2,1fr);gap:9px 8px}#info p{font-size:14px}}
 @media(max-width:355px){.versions small{font-size:10px}.enter svg{display:none}.drift svg{display:none}.versions{gap:7px}}
+.versions{flex-wrap:wrap}.versions .classic{padding-inline:18px}
+@media(max-width:640px){.versions{grid-template-columns:1fr 1fr}.versions>div:first-child{grid-column:1/-1}}
 </style>
 </head>
 <body><div class="shell">
@@ -68,23 +70,26 @@ kbd{padding:2px 6px;min-width:30px;text-align:center;border:1px solid #c8a8735f;
 <div class="content"><div class="badge">一九七八年　·　青溪县广播站</div>
 <h2 id="rain-title" class="title"><img src="./title.1f6b3724d9c8.webp" alt="雨夜来电" width="1680" height="492"><span aria-hidden="true">青<br>溪</span></h2>
 <p class="lead">暴雨夜，你被困在地下广播站。<br>一部断线的电话响了。谁在河对岸等你？</p>
-<div class="tags"><span><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg>密室逃脱</span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/></svg>单人</span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>约 2 小时</span></div>
+<div class="tags"><span><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg>密室逃脱</span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/></svg>单人</span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>六章</span></div>
 
-<p class="drift"><svg viewBox="0 0 68 38" aria-hidden="true"><path d="M3 15L33 24L64 9L49 31L18 34ZM18 19L29 3L47 17M29 3L33 24M18 34L33 24L49 31"/></svg>3D 版新增跨越十年的单人支线《纸船》</p>
+<p class="drift">重制版：机关都在场景里，直接拖、拧、插、按</p>
 <div class="versions">
- <div><a class="enter" href="./raincall-3d.html" aria-describedby="walk-progress">进入实时 3D 版<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><small id="walk-progress">第一人称 · 自由走动</small></div>
+ <div><a class="enter" href="./raincall-remake.html" aria-describedby="remake-progress">进入重制版<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><small id="remake-progress">第一人称 · 全新机关</small></div>
+ <div><a class="classic" href="./raincall-3d.html" aria-describedby="walk-progress">旧 3D 版</a><small id="walk-progress">含《纸船》支线</small></div>
  <div><a class="classic" href="./raincall.html" aria-describedby="classic-progress">原版 · 点击探索</a><small id="classic-progress">固定视角 · 点选物件</small></div>
 </div></div></article>
-<section class="screens"><div class="heading"><h2>原版场景</h2><div class="tools"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>点击放大</div></div>
-<div class="strip"><button data-src="./r0.d70a3e553d43.webp" aria-label="放大查看值班室"><img src="scene-r0.88c95795e58d.webp" width="640" height="360" alt="" loading="lazy"><span>值班室</span></button><button data-src="./lens1.b6f97a43ae21.webp" aria-label="放大查看六路交换台"><img src="scene-lens1.e392aa485c5c.webp" width="640" height="360" alt="" loading="lazy"><span>六路交换台</span></button><button data-src="./r2.7245c323f5e1.webp" aria-label="放大查看录音间"><img src="scene-r2.b6ba4c0aedbb.webp" width="640" height="360" alt="" loading="lazy"><span>录音间</span></button><button data-src="./r5.b85f40b890df.webp" aria-label="放大查看播音室"><img src="scene-r5.c58afb2b6c91.webp" width="640" height="360" alt="" loading="lazy"><span>播音室</span></button></div>
+<section class="screens"><div class="heading"><h2>重制版场景</h2><div class="tools"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>点击放大</div></div>
+<div class="strip"><button data-src="./remake-view-duty-ad2094719b.webp" aria-label="放大查看值班室"><img src="./remake-thumb-duty-61c174bdae.webp" width="640" height="360" alt="" loading="lazy"><span>值班室</span></button><button data-src="./remake-view-board-8e74a42584.webp" aria-label="放大查看总机室"><img src="./remake-thumb-board-ac9ce92627.webp" width="640" height="360" alt="" loading="lazy"><span>总机室</span></button><button data-src="./remake-view-roof-0617e7cf64.webp" aria-label="放大查看天线平台"><img src="./remake-thumb-roof-6b6dd778f9.webp" width="640" height="360" alt="" loading="lazy"><span>天线平台</span></button><button data-src="./remake-view-studio-7052dae544.webp" aria-label="放大查看播音室"><img src="./remake-thumb-studio-679c44fe1d.webp" width="640" height="360" alt="" loading="lazy"><span>播音室</span></button></div>
 </section></main>
-<footer class="tail"><span>AICORP　/　游戏大厅</span><span>两版各自存档，保存在当前浏览器</span></footer>
+<footer class="tail"><span>AICORP　/　游戏大厅</span><span>三个版本各自存档，保存在当前浏览器</span></footer>
 </div>
 <dialog id="viewer"><img id="photo" alt=""><footer><strong id="caption"></strong><div class="tools"><button aria-label="上一张" id="prev">←</button><button aria-label="下一张" id="next">→</button><button aria-label="关闭" id="close">✕</button></div></footer></dialog>
 <dialog id="info"><div class="heading" style="margin:0"><h2>游玩说明</h2><button aria-label="关闭" id="quit">✕</button></div>
 
-<p>两版讲述同一个故事。进入标题页后，选择「开始游戏」或「继续游戏」。</p>
-<h3>实时 3D 版</h3>
+<p>三个版本讲述同一个故事。进入标题页后，选择「开始游戏」或「继续游戏」。</p>
+<h3>重制版</h3>
+<p>点物件靠近，再点、按住或拖动来操作，Esc 或右键退后。道具点一下拿在手里，再点一下细看；拿着一件点另一件，可以组合。WASD 走动，F 手电，C 蹲下，J 手记，H 提示。手机请横过来玩。</p>
+<h3>旧 3D 版</h3>
 <div class="keys">
 <span><kbd>WASD</kbd>移动</span><span><kbd>拖动</kbd>环视</span><span><kbd>E</kbd>调查</span>
 <span><kbd>F</kbd>手电</span><span><kbd>C</kbd>蹲下</span><span><kbd>B</kbd>挎包</span>
@@ -92,10 +97,10 @@ kbd{padding:2px 6px;min-width:30px;text-align:center;border:1px solid #c8a8735f;
 </div>
 <p>想找《纸船》？转身调查房间后墙的防汛演习图，来回对照 1968 年和 1978 年的记录。这条支线可独自完成，也可以留到以后再解。</p>
 <h3>原版 · 点击探索</h3>
-<p>点击场景里的光点调查物件，按空格查看名称。两版均可按 Esc 返回或暂停。</p>
+<p>点击场景里的光点调查物件，按空格查看名称。旧 3D 版和原版均可按 Esc 返回或暂停。</p>
 <h3>存档与换设备</h3>
-<p>在同一浏览器、同一网站首次打开 3D 版时，可以接着原版进度玩。此后两个版本分别自动存档，互不覆盖。</p>
-<p>换设备前，请在暂停菜单导出存档，再到另一台设备的对应版本标题页选择「载入存档」。</p></dialog>
+<p>在同一浏览器、同一网站首次打开旧 3D 版时，可以接着原版进度玩。重制版用自己的存档，从头开始。三个版本互不覆盖。</p>
+<p>重制版暂时不能导出存档。另外两版换设备前，请在暂停菜单导出存档，再到另一台设备的对应版本标题页选择「载入存档」。</p></dialog>
 <script>
 const $=s=>document.querySelector(s),cards=[...document.querySelectorAll('.strip button')],viewer=$('#viewer'),info=$('#info');let n=0
 function picture(i){n=(i+cards.length)%cards.length;const card=cards[n],label=card.textContent;$('#photo').src=card.dataset.src;$('#photo').alt=label;$('#caption').textContent=label+'　'+(n+1)+' / '+cards.length;if(!viewer.open)viewer.showModal()}
@@ -114,9 +119,10 @@ function chapter(key){
  return ''
 }
 function updateProgress(){
+ try{const s=JSON.parse(localStorage.getItem('Qingxi-radio-1978-remake-v3'));if(s&&s.v===3&&s.room>=0&&s.room<7)$('#remake-progress').textContent='重制版存档 · '+(s.ended?'已通关':'第'+'一二三四五六五'[s.room]+'章')}catch{}
  const classic=chapter('Qingxi-radio-1978-v1')
  const walk=chapter('Qingxi-radio-1978-walk-v2')
- $('#walk-progress').textContent=walk?'3D 存档 · '+walk:classic?'可续原版 · '+classic:'第一人称 · 自由走动'
+ $('#walk-progress').textContent=walk?'3D 存档 · '+walk:classic?'可续原版 · '+classic:'含《纸船》支线'
  $('#classic-progress').textContent=classic?'原版存档 · '+classic:'固定视角 · 点选物件'
 }
 window.addEventListener('pageshow',updateProgress)
